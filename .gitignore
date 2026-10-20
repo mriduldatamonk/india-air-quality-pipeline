@@ -1,0 +1,20 @@
+# Python virtual environment
+.venv/
+__pycache__/
+*.pyc
+ 
+# API keys and secrets
+.env
+.env.*
+!.env.example
+credentials/
+ 
+# Local datasets
+data/raw/
+data/processed/
+*.parquet
+*.jsonl
+ 
+# DuckDB files
+*.duckdb
+*.duckdb.wal
