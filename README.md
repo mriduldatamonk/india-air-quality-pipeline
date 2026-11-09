@@ -25,19 +25,35 @@ BigQuery Bronze Layer (Planned)
        v
 dbt Silver / Gold Models (Planned)
  
-Current Progress
- 
+## Current Progress
+
+### Completed
+
 - [x] Python virtual environment setup
 - [x] Git repository and GitHub integration
 - [x] OpenAQ API authentication
-- [x] India location metadata retrieval
-- [x] Raw JSON landing ("data/raw/india_locations.json")
+- [x] Initial India location metadata retrieval (100 locations)
+- [x] Raw JSON landing (`data/raw/india_locations.json`)
 - [x] DuckDB validation of 100 fetched locations
-- [ ] API pagination and incremental ingestion
+- [x] Initial location and sensor metadata profiling (1,058 sensors across 100 locations)
+- [x] Parameter distribution analysis across 12 measurement parameters
+- [x] Profiling documentation
+
+### In Progress / Pending
+
+- [ ] Complete India location discovery using API pagination
+- [ ] Complete India sensor inventory
+- [ ] Sensor-level measurement availability assessment
+- [ ] Historical raw measurement ingestion
+- [ ] API pagination, retries and rate-limit handling
+- [ ] Incremental ingestion and watermark management
+- [ ] Raw JSON / Parquet data lake implementation
+- [ ] DuckDB data quality validation
 - [ ] Google Cloud Storage integration
-- [ ] BigQuery ingestion
-- [ ] dbt transformations
-- [ ] Scheduling and CI/CD
+- [ ] BigQuery Bronze layer ingestion
+- [ ] dbt Silver / Gold transformations
+- [ ] Scheduling and orchestration
+- [ ] GitHub Actions CI/CD
  
 Local Setup
  
