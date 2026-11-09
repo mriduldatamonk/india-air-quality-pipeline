@@ -94,3 +94,58 @@ SAMPLE LOCATIONS:
 235 Anand Vihar, New Delhi - DPCC Sensors: 18
 236 Mandir Marg, Delhi - DPCC Sensors: 6
 286 Collectorate - Gaya - BSPCB Sensors: 5 -->
+
+
+
+## Complete India Inventory Profiling – 9 November 2026
+
+### Dataset Overview
+
+The profiling was extended from the initial 100-location sample to the complete discovered inventory of 775 Indian locations.
+
+| Metric | Result |
+|---|---:|
+| Total locations | 775 |
+| Total sensors | 9,706 |
+| Distinct parameters | 15 |
+| Average sensors per location | 12.52 |
+
+### Parameter Distribution
+
+| Parameter | Sensor Count |
+|---|---:|
+| pm25 | 1,078 |
+| no2 | 1,013 |
+| co | 1,002 |
+| pm10 | 991 |
+| so2 | 975 |
+| o3 | 972 |
+| relativehumidity | 623 |
+| temperature | 621 |
+| no | 589 |
+| nox | 589 |
+| wind_direction | 570 |
+| wind_speed | 567 |
+| pm1 | 57 |
+| um003 | 56 |
+| pressure | 3 |
+
+### Key Findings
+
+- PM2.5 has the highest sensor representation, with 1,078 sensors.
+- Six major air-quality parameters (PM2.5, PM10, NO2, CO, SO2 and O3) have substantial sensor representation.
+- Meteorological parameters such as temperature, relative humidity and wind measurements are also present.
+- PM1, UM003 and pressure have relatively low representation.
+- The initial 100-location sample contained 12 parameters, whereas the complete inventory contains 15.
+
+### Engineering Implications
+
+- Sensor inventory can guide the selection of parameters and sensors for historical measurement ingestion.
+- Low-frequency parameters may require separate availability checks.
+- Sensor metadata counts must not be interpreted as proof of active measurement availability.
+
+### Limitation
+
+This profiling covers sensor metadata associated with the 775 discovered locations. It does not establish whether every sensor has historical readings, continuous measurements or recent activity.
+
+A separate measurement availability assessment is required before designing the full historical ingestion workload.
